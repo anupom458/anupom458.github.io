@@ -76,7 +76,7 @@ export const experience: ExperienceItem[] = [
     period: "Jan 2023 – Sep 2026",
     color: "#8b5cf6",
     bullets: [
-      "Built PILOT, the company's lab operations platform — project tracking, QC review, inventory, scheduling, analytics and notifications — used daily by all 17 staff; 385 releases and ~1,980 automated tests since June 2026",
+      "Built PILOT, the company's lab operations platform covering project tracking, QC review, inventory, scheduling, analytics, and notifications. Used by about 20 staff across the company, it provides single sign-on for NemaQC and other internal apps, with 500+ releases and 5,800+ automated tests since June 2026",
       "Integrated PILOT across the lab's systems: NemaStudio.ai, NemaQC (PILOT serves as its SSO provider), Project Planning, and Microsoft Teams",
       "Led 10-phase redesign of NemaStudio.ai (React 18, MUI, Plotly.js, WebSocket)",
       "Architected microfluidics platforms for automated _C. elegans_ assays",
@@ -131,7 +131,7 @@ export const featuredWork: FeaturedProject[] = [
     emoji: "🎛️",
     badge: "Lab Operations",
     badgeColor: "purple",
-    description: "NemaLife's lab operations platform, built in-house and used daily by all 17 staff. Unifies project tracking, QC review, inventory, scheduling, analytics, and notifications into a single system of record, and acts as the SSO provider for NemaQC. 385 releases and ~1,980 automated tests since June 2026.",
+    description: "NemaLife's lab operations platform, built in-house and used by about 20 staff across the company. Unifies project tracking, QC review, inventory, scheduling, analytics, and notifications into a single system of record, and provides single sign-on for NemaQC and other internal apps. 500+ releases and 5,800+ automated tests since June 2026.",
     tech: ["React 18", "TypeScript", "Node.js", "SQLite", "Docker", "SSO/RBAC", "SSE"],
     footer: "NemaLife Inc. · Internal Platform",
     gradient: "from-purple/20 to-cyan/20",
