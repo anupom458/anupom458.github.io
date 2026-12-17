@@ -103,8 +103,10 @@ html { color-scheme: light; }
 /* Frosted card surface */
 .glass {
   background: rgb(var(--glass-bg) / var(--glass-bg-alpha));
-  backdrop-filter: blur(16px);
+  /* Prefixed first: the production minifier keeps only the last of the pair, and
+     Chrome/Firefox ignore the -webkit- one, so the reverse order ships no blur. */
   -webkit-backdrop-filter: blur(16px);
+  backdrop-filter: blur(16px);
   border: 1px solid rgb(var(--glass-border) / var(--glass-border-alpha));
   box-shadow: var(--glass-shadow);
 }
